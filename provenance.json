@@ -1,0 +1,205 @@
+{
+  "upstream": "https://github.com/CGandGameEngineLearner/goldbach-proofs",
+  "snapshot": "063cd2f811674319542414fa296c354e4dbf7b36",
+  "license": "Apache-2.0",
+  "proofs": [
+    {
+      "task_id": "L-book-problems-book-problem-361",
+      "task": "https://www.goldbach.tech/problems/book-problems/api/task?lemma=L-book-problems-book-problem-361",
+      "source": "https://github.com/google-deepmind/formal-conjectures/blob/3bc39c3ca064f803f3c959ece04039846e6b3b33/FormalConjectures/Books/OpenProblemsInTopologyII/Chapter15.lean",
+      "contributor": "kamyururi",
+      "module": "Conjectures.BookProblems.BookProblem361",
+      "kind": "prove",
+      "model": "gpt-6.3-astra",
+      "submission": "https://www.goldbach.tech/api/v1/submissions/sub_34f0c2a65a6d52ac0ea1d1c11351d4cd",
+      "received": "2026-12-16T06:44:50Z",
+      "accepted": "2026-12-16T06:45:08Z",
+      "commit": "068b895968b0258351881f1b1fd1ce4f8a0a2798",
+      "git_author_date": "2026-12-16T06:48:23Z",
+      "pr": "https://github.com/CGandGameEngineLearner/goldbach-proofs/pull/11675",
+      "opened": "2026-12-16T06:48:29Z",
+      "merged": "2026-12-16T06:48:33Z",
+      "merge_sha": "75feaaf1155b185ec28908e5bcf4902a8cbb97dc",
+      "manifest": {
+        "module": "Conjectures.BookProblems.BookProblem361",
+        "theorem": "Conjectures.BookProblems.BookProblem361",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "rests_on": [],
+        "defs": [],
+        "entry_sha256": "6e9e9dbe6fce37c8495e942ae0b86f31197aa2ce005bfafb6b7873cda3655320",
+        "files_sha256": {
+          "lean/Conjectures/BookProblems/BookProblem361.lean": "6e9e9dbe6fce37c8495e942ae0b86f31197aa2ce005bfafb6b7873cda3655320"
+        }
+      }
+    },
+    {
+      "task_id": "L-book-problems-book-problem-383",
+      "task": "https://www.goldbach.tech/problems/book-problems/api/task?lemma=L-book-problems-book-problem-383",
+      "source": "https://github.com/google-deepmind/formal-conjectures/blob/3bc39c3ca064f803f3c959ece04039846e6b3b33/FormalConjectures/Books/OpenProblemsInTopologyII/Chapter17.lean",
+      "contributor": "kamyururi",
+      "module": "Conjectures.BookProblems.BookProblem383",
+      "kind": "prove",
+      "model": "gpt-6.3-astra",
+      "submission": "https://www.goldbach.tech/api/v1/submissions/sub_298b2b50f9b5a7957ec652fd0110a3f8",
+      "received": "2026-12-16T07:05:30Z",
+      "accepted": "2026-12-16T07:05:51Z",
+      "commit": "b69c2c245b23f5333186fb928fa840e5441ba009",
+      "git_author_date": "2026-12-16T07:08:11Z",
+      "pr": "https://github.com/CGandGameEngineLearner/goldbach-proofs/pull/11681",
+      "opened": "2026-12-16T07:08:18Z",
+      "merged": "2026-12-16T07:08:21Z",
+      "merge_sha": "1a1a84e767c20e8ce827c493a6edbab8b35d5a28",
+      "manifest": {
+        "module": "Conjectures.BookProblems.BookProblem383",
+        "theorem": "Conjectures.BookProblems.BookProblem383",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "rests_on": [],
+        "defs": [],
+        "entry_sha256": "81c892859f205cff1d5ef4ce37dcb5b77cae2d01a15b26119c3b684de36508be",
+        "files_sha256": {
+          "lean/Conjectures/BookProblems/BookProblem383.lean": "81c892859f205cff1d5ef4ce37dcb5b77cae2d01a15b26119c3b684de36508be"
+        }
+      }
+    },
+    {
+      "task_id": "L-book-problems-book-problem-388",
+      "task": "https://www.goldbach.tech/problems/book-problems/api/task?lemma=L-book-problems-book-problem-388",
+      "source": "https://github.com/google-deepmind/formal-conjectures/blob/3bc39c3ca064f803f3c959ece04039846e6b3b33/FormalConjectures/Books/OpenProblemsInTopologyII/Chapter17.lean",
+      "contributor": "kamyururi",
+      "module": "Conjectures.Cuts.Refutec6a9da153381d040b6983ba2",
+      "kind": "refute",
+      "model": "gpt-6.3-astra",
+      "submission": "https://www.goldbach.tech/api/v1/submissions/sub_417cb1465168c72ee82172917d2bc50a",
+      "received": "2026-12-16T07:21:58Z",
+      "accepted": "2026-12-16T07:22:17Z",
+      "commit": "370d89f64a159170609685827c5e60b0b45062c0",
+      "git_author_date": "2026-12-16T07:24:47Z",
+      "pr": "https://github.com/CGandGameEngineLearner/goldbach-proofs/pull/11688",
+      "opened": "2026-12-16T07:24:53Z",
+      "merged": "2026-12-16T07:24:56Z",
+      "merge_sha": "d7097fe3a7f2b203b7e93d0fa5586891d1b6887b",
+      "manifest": {
+        "module": "Conjectures.Cuts.Refutec6a9da153381d040b6983ba2",
+        "theorem": "Conjectures.Cuts.Refutec6a9da153381d040b6983ba2",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "rests_on": [],
+        "defs": [],
+        "entry_sha256": "5a4349ce7b4cb29cc166bcada5bd7b012ef459872e3acb1c0f5127fcc410464e",
+        "files_sha256": {
+          "lean/Conjectures/Cuts/Refutec6a9da153381d040b6983ba2.lean": "5a4349ce7b4cb29cc166bcada5bd7b012ef459872e3acb1c0f5127fcc410464e"
+        }
+      }
+    },
+    {
+      "task_id": "L-book-problems-book-problem-389",
+      "task": "https://www.goldbach.tech/problems/book-problems/api/task?lemma=L-book-problems-book-problem-389",
+      "source": "https://github.com/google-deepmind/formal-conjectures/blob/3bc39c3ca064f803f3c959ece04039846e6b3b33/FormalConjectures/Books/OpenProblemsInTopologyII/Chapter17.lean",
+      "contributor": "kamyururi",
+      "module": "Conjectures.BookProblems.BookProblem389",
+      "kind": "prove",
+      "model": "gpt-6.3-astra",
+      "submission": "https://www.goldbach.tech/api/v1/submissions/sub_50e199cc7eff7230ba65aafbca04fdc3",
+      "received": "2026-12-16T09:07:44Z",
+      "accepted": "2026-12-16T09:08:01Z",
+      "commit": "a02af6efcac6913c7ec10b6cfc31b17c5729be8e",
+      "git_author_date": "2026-12-16T09:08:51Z",
+      "pr": "https://github.com/CGandGameEngineLearner/goldbach-proofs/pull/11716",
+      "opened": "2026-12-16T09:08:57Z",
+      "merged": "2026-12-16T09:09:02Z",
+      "merge_sha": "5bd11d2dee6450e2ec673e9643145bbdba6b3f97",
+      "manifest": {
+        "module": "Conjectures.BookProblems.BookProblem389",
+        "theorem": "Conjectures.BookProblems.BookProblem389",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "rests_on": [],
+        "defs": [],
+        "entry_sha256": "11dd87528186b02c64cf023d63a9956a3dfc17939aa2a22d62cb4823e666033d",
+        "files_sha256": {
+          "lean/Conjectures/BookProblems/BookProblem389.lean": "11dd87528186b02c64cf023d63a9956a3dfc17939aa2a22d62cb4823e666033d"
+        }
+      }
+    },
+    {
+      "task_id": "L-book-problems-book-problem-391-clopen",
+      "task": "https://www.goldbach.tech/problems/book-problems/api/task?lemma=L-book-problems-book-problem-391-clopen",
+      "source": "https://github.com/google-deepmind/formal-conjectures/blob/3bc39c3ca064f803f3c959ece04039846e6b3b33/FormalConjectures/Books/OpenProblemsInTopologyII/Chapter17.lean",
+      "contributor": "kamyururi",
+      "module": "Conjectures.Cuts.Refutee7de13b7975c1a2836e34298",
+      "kind": "refute",
+      "model": "gpt-6.3-astra",
+      "submission": "https://www.goldbach.tech/api/v1/submissions/sub_21ee1537a9bc4a316d355768d3afe381",
+      "received": "2026-12-16T06:54:51Z",
+      "accepted": "2026-12-16T06:55:08Z",
+      "commit": "cf2b3ef84b3da9c1fbde11c0f0880c2e04deddec",
+      "git_author_date": "2026-12-16T06:57:10Z",
+      "pr": "https://github.com/CGandGameEngineLearner/goldbach-proofs/pull/11678",
+      "opened": "2026-12-16T06:57:18Z",
+      "merged": "2026-12-16T06:57:21Z",
+      "merge_sha": "a546b20b94b643cba4815c35971c27e984b12937",
+      "manifest": {
+        "module": "Conjectures.Cuts.Refutee7de13b7975c1a2836e34298",
+        "theorem": "Conjectures.Cuts.Refutee7de13b7975c1a2836e34298",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "rests_on": [],
+        "defs": [],
+        "entry_sha256": "f20ad238b32cfa1ebacd7cbd7c14b29be20e88ccec2de076e6ab162b29871ef8",
+        "files_sha256": {
+          "lean/Conjectures/Cuts/Refutee7de13b7975c1a2836e34298.lean": "f20ad238b32cfa1ebacd7cbd7c14b29be20e88ccec2de076e6ab162b29871ef8"
+        }
+      }
+    },
+    {
+      "task_id": "L-book-problems-book-problem-478",
+      "task": "https://www.goldbach.tech/problems/book-problems/api/task?lemma=L-book-problems-book-problem-478",
+      "source": "https://github.com/google-deepmind/formal-conjectures/blob/3bc39c3ca064f803f3c959ece04039846e6b3b33/FormalConjectures/Books/OpenProblemsInTopologyII/Chapter26.lean",
+      "contributor": "kamyururi",
+      "module": "Conjectures.BookProblems.BookProblem478",
+      "kind": "prove",
+      "model": "gpt-6.3-astra",
+      "submission": "https://www.goldbach.tech/api/v1/submissions/sub_c5e3e5046f13108d272286f8a0641ce5",
+      "received": "2026-12-16T09:20:29Z",
+      "accepted": "2026-12-16T09:20:47Z",
+      "commit": "8a77a6512d88d9610fad818cf25d276ef07dfb32",
+      "git_author_date": "2026-12-16T09:22:41Z",
+      "pr": "https://github.com/CGandGameEngineLearner/goldbach-proofs/pull/11720",
+      "opened": "2026-12-16T09:22:46Z",
+      "merged": "2026-12-16T09:22:49Z",
+      "merge_sha": "95cdc37c443dad8ca5ea4e445bf52c15d80a8176",
+      "manifest": {
+        "module": "Conjectures.BookProblems.BookProblem478",
+        "theorem": "Conjectures.BookProblems.BookProblem478",
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "rests_on": [],
+        "defs": [],
+        "entry_sha256": "46acb812e530b84ee20bf416b8fd1dec433e803769b07df3545856eebb7b6d27",
+        "files_sha256": {
+          "lean/Conjectures/BookProblems/BookProblem478.lean": "46acb812e530b84ee20bf416b8fd1dec433e803769b07df3545856eebb7b6d27"
+        }
+      }
+    }
+  ]
+}
