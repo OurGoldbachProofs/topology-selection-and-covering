@@ -1,5 +1,5 @@
 name = "conjectures"
-defaultTargets = ["Results", "Audit"]
+defaultTargets = ["Results", "Audit", "AuditDensity"]
 
 [[require]]
 name = "mathlib"
@@ -14,3 +14,6 @@ name = "Results"
 
 [[lean_lib]]
 name = "Audit"
+
+[[lean_lib]]
+name = "AuditDensity"

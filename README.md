@@ -1,10 +1,10 @@
 # 拓扑中的选择与覆盖 / Six problems from Open Problems in Topology II
 
-六个 Lean 结果覆盖连续选择、函数空间和开覆盖。第 388 与 389 题形成对照。对无限 Hausdorff 空间，非空闭集族上的连续选择一般不能保证存在较弱的线序拓扑并使每个非空闭集有最小元。加入序列紧性后，结论成立。第 478 题保留集合论前提。
+六道题的七个 Lean 入口覆盖连续选择、函数空间和开覆盖。第 388 与 389 题形成对照。对无限 Hausdorff 空间，非空闭集族上的连续选择一般不能保证存在较弱的线序拓扑并使每个非空闭集有最小元。加入序列紧性后，结论成立。第 478 题保留集合论前提。
 
-**Lean 4.36.0 · Goldbach CI 已验收 / Accepted.** 已逐文件核对 6 个证明文件的 SHA-256。下表链接到原始回执。[独立构建记录 / Verification runs](https://github.com/OurGoldbachProofs/topology-selection-and-covering/actions/workflows/verify.yml)
+**Lean 4.36.0 · Goldbach CI 已验收 / Accepted.** 已逐文件核对 7 个证明文件的 SHA-256。下表链接到原始回执。[独立构建记录 / Verification runs](https://github.com/OurGoldbachProofs/topology-selection-and-covering/actions/workflows/verify.yml)
 
-Six Lean results address continuous selections, function spaces and covers. On an infinite Hausdorff space a continuous selector on nonempty closed sets need not yield a coarser linear order topology making every nonempty closed set have a least element. Sequential compactness suffices. Problem 478 assumes $\aleph_\omega<\mathfrak c$.
+Seven Lean statements for six problems address continuous selections, function spaces and covers. On an infinite Hausdorff space a continuous selector on nonempty closed sets need not yield a coarser linear order topology making every nonempty closed set have a least element. Sequential compactness suffices. Problem 478 assumes $\aleph_\omega<\mathfrak c$.
 
 ## 定理入口 / Results
 
@@ -16,6 +16,7 @@ Six Lean results address continuous selections, function spaces and covers. On a
 | [389 · 序列紧情形 / sequentially compact case](Conjectures/BookProblems/BookProblem389.lean#L689) | 证明 / Proof | [题面](https://github.com/google-deepmind/formal-conjectures/blob/3bc39c3ca064f803f3c959ece04039846e6b3b33/FormalConjectures/Books/OpenProblemsInTopologyII/Chapter17.lean) · [任务](https://www.goldbach.tech/problems/book-problems/api/task?lemma=L-book-problems-book-problem-389) · [验收回执](https://www.goldbach.tech/api/v1/submissions/sub_50e199cc7eff7230ba65aafbca04fdc3) |
 | [391 · 闭开子集 / clopen variant](Conjectures/Cuts/Refutee7de13b7975c1a2836e34298.lean#L255) | 反例 / Refutation | [题面](https://github.com/google-deepmind/formal-conjectures/blob/3bc39c3ca064f803f3c959ece04039846e6b3b33/FormalConjectures/Books/OpenProblemsInTopologyII/Chapter17.lean) · [任务](https://www.goldbach.tech/problems/book-problems/api/task?lemma=L-book-problems-book-problem-391-clopen) · [验收回执](https://www.goldbach.tech/api/v1/submissions/sub_21ee1537a9bc4a316d355768d3afe381) |
 | [478 · 覆盖性质 / covering properties](Conjectures/BookProblems/BookProblem478.lean#L601) | 证明 / Proof | [题面](https://github.com/google-deepmind/formal-conjectures/blob/3bc39c3ca064f803f3c959ece04039846e6b3b33/FormalConjectures/Books/OpenProblemsInTopologyII/Chapter26.lean) · [任务](https://www.goldbach.tech/problems/book-problems/api/task?lemma=L-book-problems-book-problem-478) · [验收回执](https://www.goldbach.tech/api/v1/submissions/sub_c5e3e5046f13108d272286f8a0641ce5) |
+| [391 · 全空间选择值 / selector values](Conjectures/Cuts/Refuteebe69dfc5c609b30f46f1123.lean#L309) | 反例 / Refutation | [题面](https://github.com/google-deepmind/formal-conjectures/blob/3bc39c3ca064f803f3c959ece04039846e6b3b33/FormalConjectures/Books/OpenProblemsInTopologyII/Chapter17.lean) · [任务](https://www.goldbach.tech/problems/book-problems/api/task?lemma=L-book-problems-book-problem-391) · [验收回执](https://www.goldbach.tech/api/v1/submissions/sub_9c6b81d550d4c8e93b38254293876dd0) |
 
 ## 背景与方法 / Context and proof
 
@@ -27,7 +28,7 @@ Six Lean results address continuous selections, function spaces and covers. On a
 | 383 | 构造无限 Hausdorff 空间，在至多两点的非空子集上有连续选择，在至多三点时没有。实数上的三相星形邻域允许两点比较，三点选择会与循环移位矛盾。 |
 | 388 | 反例在首个不可数序数上连接三元组，能对非空闭集连续选择，却排除任何较弱的线序拓扑。 |
 | 389 | 对序列紧的无限 Hausdorff 空间，从闭集选择限制出的两点选择构造序。承接 Motooka 与 Yamauchi 的切分方法，再用闭集上的连续性和序列紧性排除无最小元的闭集。 |
-| 391 | 只处理闭开集变体。分裂非负射线给出无限、Hausdorff、全分离且有非空闭集连续选择的空间，其中一个非空开集不含任何非空闭开子集。 |
+| 391 | 同一构造给出两个反例。分裂非负射线给出无限、Hausdorff、全分离且有非空闭集连续选择的空间，其中一个非空开集不含任何非空闭开子集。所有连续选择在全空间上的取值也避开此开集，故这些值不稠密。 |
 | 478 | 假设 $\aleph_\omega<\mathfrak c$，存在所有单点均为 $G_\delta$ 的 Tychonoff 空间，满足线性 Lindelöf 性却非 Lindelöf。用序数积、互异实数标签和紧集投影控制递增开覆盖。该基数不等式是定理前提。 |
 
 ## 构建与核验 / Reproduction
@@ -42,10 +43,11 @@ lake exe cache get
 lake env lean --version
 lake build
 lake env lean Audit.lean > audit.txt
-python3 audit_check.py audit.txt
+lake env lean AuditDensity.lean > density.txt
+python3 audit_check.py audit.txt density.txt
 ```
 
-[Results.lean](Results.lean) 汇集入口。[Audit.lean](Audit.lean) 对顶层定理和关键引理运行 `#check` 和 `#print axioms`。原平台回执中顶层定理的公理只有 `propext`、`Classical.choice`、`Quot.sound`，无 `sorryAx`。定理显式前提以源码为准。[核验程序](audit_check.py) 比对文件集合与哈希，并检查公理输出。[Linux 工作流](.github/workflows/verify.yml) 在新检出中复用 Mathlib 缓存，从源码构建本仓模块。平台回执与本仓运行分别记录。
+[Results.lean](Results.lean) 汇集六个入口。第 391 题的两份源码各自定义了同名的 `Split391` 对象，因此选择值稠密性反例由 [AuditDensity.lean](AuditDensity.lean) 单独导入并审计。两个审计入口均在默认构建内。[Audit.lean](Audit.lean) 对顶层定理和关键引理运行 `#check` 和 `#print axioms`。原平台回执中顶层定理的公理只有 `propext`、`Classical.choice`、`Quot.sound`，无 `sorryAx`。定理显式前提以源码为准。[核验程序](audit_check.py) 比对文件集合与哈希，并检查公理输出。[Linux 工作流](.github/workflows/verify.yml) 在新检出中复用 Mathlib 缓存，从源码构建本仓模块。平台回执与本仓运行分别记录。
 
 ## 贡献与时间 / Contributions
 
@@ -59,6 +61,7 @@ python3 audit_check.py audit.txt
 | 389 · 序列紧情形 | [@kamyururi](https://github.com/CGandGameEngineLearner/goldbach-proofs/commit/a02af6efcac6913c7ec10b6cfc31b17c5729be8e) · [`a02af6efc`](https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/a02af6efcac6913c7ec10b6cfc31b17c5729be8e/lean/Conjectures/BookProblems/BookProblem389.lean) | 09:08:51 | [09:08:01](https://www.goldbach.tech/api/v1/submissions/sub_50e199cc7eff7230ba65aafbca04fdc3) | [#11716](https://github.com/CGandGameEngineLearner/goldbach-proofs/pull/11716) · 09:08:57 | [09:09:02](https://github.com/CGandGameEngineLearner/goldbach-proofs/commit/5bd11d2dee6450e2ec673e9643145bbdba6b3f97) |
 | 391 · 闭开子集 | [@kamyururi](https://github.com/CGandGameEngineLearner/goldbach-proofs/commit/cf2b3ef84b3da9c1fbde11c0f0880c2e04deddec) · [`cf2b3ef84`](https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/cf2b3ef84b3da9c1fbde11c0f0880c2e04deddec/lean/Conjectures/Cuts/Refutee7de13b7975c1a2836e34298.lean) | 06:57:10 | [06:55:08](https://www.goldbach.tech/api/v1/submissions/sub_21ee1537a9bc4a316d355768d3afe381) | [#11678](https://github.com/CGandGameEngineLearner/goldbach-proofs/pull/11678) · 06:57:18 | [06:57:21](https://github.com/CGandGameEngineLearner/goldbach-proofs/commit/a546b20b94b643cba4815c35971c27e984b12937) |
 | 478 · 覆盖性质 | [@kamyururi](https://github.com/CGandGameEngineLearner/goldbach-proofs/commit/8a77a6512d88d9610fad818cf25d276ef07dfb32) · [`8a77a6512`](https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/8a77a6512d88d9610fad818cf25d276ef07dfb32/lean/Conjectures/BookProblems/BookProblem478.lean) | 09:22:41 | [09:20:47](https://www.goldbach.tech/api/v1/submissions/sub_c5e3e5046f13108d272286f8a0641ce5) | [#11720](https://github.com/CGandGameEngineLearner/goldbach-proofs/pull/11720) · 09:22:46 | [09:22:49](https://github.com/CGandGameEngineLearner/goldbach-proofs/commit/95cdc37c443dad8ca5ea4e445bf52c15d80a8176) |
+| 391 · 全空间选择值 | [@kamyururi](https://github.com/CGandGameEngineLearner/goldbach-proofs/commit/b7ae6dcdee8dd8377149453a83a851a1075e9fbf) · [`b7ae6dcde`](https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/b7ae6dcdee8dd8377149453a83a851a1075e9fbf/lean/Conjectures/Cuts/Refuteebe69dfc5c609b30f46f1123.lean) | 06:57:10 | [06:55:44](https://www.goldbach.tech/api/v1/submissions/sub_9c6b81d550d4c8e93b38254293876dd0) | [#11678](https://github.com/CGandGameEngineLearner/goldbach-proofs/pull/11678) · 06:57:18 | [06:57:21](https://github.com/CGandGameEngineLearner/goldbach-proofs/commit/a546b20b94b643cba4815c35971c27e984b12937) |
 
 [来源清单](provenance.json) 保存完整提交号、任务与提交回执、模型登记、文件哈希和合并记录。迁移保留证明字节和原作者，另加构建、审计和说明文件。历史优先权不在本次核验范围内。
 

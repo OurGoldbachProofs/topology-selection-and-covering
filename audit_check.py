@@ -19,9 +19,10 @@ actual = {f.as_posix(): hashlib.sha256(f.read_bytes()).hexdigest()
           for f in Path("Conjectures").rglob("*.lean")}
 require(files == actual, "Source files differ from the Goldbach manifest.")
 print(len(actual), "source hashes verified")
-if len(sys.argv) == 2:
-    log = Path(sys.argv[1]).read_text(encoding="utf8")
-    audit = Path("Audit.lean").read_text(encoding="utf8")
+require(len(sys.argv) in (1, 3), "Provide both audit logs")
+if len(sys.argv) == 3:
+    log = "\n".join(Path(t).read_text(encoding="utf8") for t in sys.argv[1:])
+    audit = "\n".join(Path(t).read_text(encoding="utf8") for t in ("Audit.lean", "AuditDensity.lean"))
     targets = re.findall(r"^#print axioms (\S+)", audit, re.M)
     require(targets and targets == re.findall(r"^#check (\S+)", audit, re.M), "Entry list mismatch")
     require(all(r["module"] in targets for r in records), "Missing proof entry")

@@ -36,4 +36,5 @@ jobs:
           lake env lean --version
           git diff --exit-code -- lake-manifest.json lean-toolchain
           lake env lean Audit.lean | tee audit.txt
-          python3 audit_check.py audit.txt
+          lake env lean AuditDensity.lean | tee density.txt
+          python3 audit_check.py audit.txt density.txt
